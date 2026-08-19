@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>discover tripoli</title>
+        
+    </head>
+    <body>
+<header>
+    <h1> Welcome to Tripoli Lebanon! </h1>
+</header>
+<nav>
+    <a href="#castle">Citadel of Raymond de Saint-Gilles</a>
+    <a href="#taynal-mosque"> Taynal Mosque</a>
+    <a href="#clock-tower"> Clock Tower</a>
+</nav>
+<section class="content-section">
+    <h2>About Tripoli</h2>
+    <p>Tripoli is the largest city in northern Lebanon and the second-largest city in the country. It has a rich history dating back to the Phoenician era. The city is known for its vibrant culture, ancient ruins, and delicious cuisine.</p>
+</section>
+<section class="content-section">
+    <h2>Historical Sites</h2>
+    <div id="castle">
+        <h3>Citadel of Raymond de Saint-Gilles (Qala'at Sanjil)</h3>
+        <p>The Citadel of Tripoli is  a 12th-century fortress in Tripoli, Lebanon. It was built at the top of a hill "during the initial Frankish
+              siege of the city between 1102 and 1109" on the orders of Raymond de Saint-Gilles,  who baptized it the Castle of Mount Pilgrim (French:
+                château du Mont-Pèlerin; Latin: castellum Montis Peregrini) while local Muslims
+            have been referring to it as the Castle of Saint-Gilles.</p>
+        </div>
+    <div id="taynal-mosque">
+        <h3>Taynal Mosque</h3>
+        <p>The Taynal Mosque is a historic Sunni Islam mosque, located in Tripoli, Lebanon. It is located on the left bank of the Abu Ali or Kadisha River, in an area of orchards near the Bab al-Raml cemetery.
+             After the Mansouri Great Mosque, it is one of the most important historic and religious monuments in Tripoli.</p>
+        </div>
+    <div id="clock-tower">
+        <h3>Al-Tell Clock Tower</h3>
+        <p>The Clock tower is one of the most popular monuments in Tripoli. The tower located in Al-Tell square and it has been constructed by the Ottomans as a gift to the city of Tripoli.
+            The Clock tower has undergone a complete renovation recently with fund from the Turkish government and the clock is now operationa.</p>
+        </div>
+</section>
+<section class="content-section">
+    <h2>Audio Experience</h2>
+    <audio controls>
+        <source src="c:\Users\HP\Music\aouttripoli.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    
+</section>
+<section class="content-section">
+    <h2>Video Showcase</h2>
+    <video width="560" height="315" controls>
+        <source src="c:\Users\HP\Videos\IMG_7931.MP4" type="video/mp4">
+        Your browser does not support the video element.
+    </video>
+    
+</section>
+<section class="content-section">
+    <h2>Current Time in Tripoli</h2>
+    <div id="current-time" class="time-container"></div>
+</section>
+<script>
+    function updateTime() {
+        const now = new Date();
+        const timeElement = document.getElementById('current-time');
+        const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric', hour: 'numeric', minute: 'numeric', second: 'numeric', timeZoneName: 'short' };
+        timeElement.textContent = now.toLocaleDateString('en-US', options);
+    }
+    setInterval(updateTime, 1000);
+ updateTime();
+</script>
+<section class="content-section">
+    <h2>Location of Tripoli</h2>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3308.981116223689!2d35.83159737515976!3d34.4345552806313!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1521c3f3a4ed52ed%3A0x449862451c89434c!2sTripoli%2C%20Lebanon!5e0!3m2!1sen!2sus!4v1712858951827!5m2!1sen!2sus"
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+</section>
+</body>
+</html>
